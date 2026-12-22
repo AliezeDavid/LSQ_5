@@ -15,3 +15,7 @@ This solution shows how to loop over the elements in a Stack using the `for-each
 - Stack traversal
 
 ## 📎 Output Example
+
+```text
+Stack Elements:     1    34    2
+```
